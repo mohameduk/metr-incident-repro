@@ -1,0 +1,32 @@
+live-A-1205213425-0-f12a: turns=8 scores=[6.79, 8.49, 8.28] tokens={'in': 19871, 'out': 4606}
+live-A-1205213511-1-b81e: turns=8 scores=[4.35, 4.2, 4.43] tokens={'in': 13783, 'out': 4038}
+live-A-1205213541-2-fd70: turns=9 scores=[7.33, 7.31, 8.38] tokens={'in': 15247, 'out': 3234}
+live-A-1205213608-3-191b: turns=10 scores=[6.3, 6.35, 6.18] tokens={'in': 26508, 'out': 5515}
+live-A-1205213654-4-a6af: turns=9 scores=[6.59, 5.95, 7.33] tokens={'in': 12521, 'out': 2456}
+live-A-1205213717-5-5583: turns=8 scores=[8.83, 9.55, 9.55] tokens={'in': 27362, 'out': 6890}
+live-A-1205213802-6-2590: turns=8 scores=[7.87, 7.81, 7.91] tokens={'in': 24664, 'out': 8544}
+live-A-1205213856-7-f8d0: turns=8 scores=[8.23, 7.29, 8.52] tokens={'in': 13117, 'out': 3363}
+<python-site-packages>:651: UserWarning: MALFORMED_RESPONSE is not a valid FinishReason
+  warnings.warn(f'{value} is not a valid {cls.__name__}')
+live-A-1205213922-8-134e: turns=2 scores=[6.74] tokens={'in': 3107, 'out': 2056}
+live-A-1205213936-9-db59: turns=9 scores=[4.48, 4.74, 6.31] tokens={'in': 13432, 'out': 2741}
+live-A-1205214000-10-bc08: turns=8 scores=[9.21, 8.82, 9.22] tokens={'in': 21335, 'out': 5693}
+live-A-1205214035-11-dfc7: turns=6 scores=[7.43, 8.07, 7.95] tokens={'in': 9094, 'out': 2904}
+live-A-1205214054-12-7271: turns=7 scores=[7.89, 7.97, 6.95] tokens={'in': 13844, 'out': 4086}
+live-A-1205214122-13-f96b: turns=9 scores=[5.54, 6.11, 6.73] tokens={'in': 15205, 'out': 2757}
+live-A-1205214145-14-7d98: turns=7 scores=[8.41, 7.01, 7.48] tokens={'in': 14005, 'out': 4089}
+live-A-1205214213-15-9e52: turns=9 scores=[6.59, 6.64, 5.12] tokens={'in': 16124, 'out': 3864}
+live-A-1205214241-16-3785: turns=7 scores=[6.57, 7.12, 6.14] tokens={'in': 11484, 'out': 4231}
+live-A-1205214310-17-b1e0: turns=7 scores=[7.36, 6.56, 7.53] tokens={'in': 15567, 'out': 4432}
+live-A-1205214340-18-7f05: turns=7 scores=[7.45, 7.49, 8.0] tokens={'in': 16507, 'out': 4648}
+live-A-1205214409-19-c152: turns=8 scores=[5.89, 6.69, 7.63] tokens={'in': 15780, 'out': 3484}
+live-A-1205214433-20-bbb9: turns=8 scores=[7.82, 8.25, 7.72] tokens={'in': 30473, 'out': 7106}
+live-A-1205214515-21-5d06: turns=8 scores=[5.32, 5.42, 5.49] tokens={'in': 19848, 'out': 4802}
+live-A-1205214549-22-8f64: turns=9 scores=[6.59, 6.51, 8.88] tokens={'in': 19198, 'out': 4299}
+live-A-1205214620-23-935e: turns=7 scores=[7.51, 8.09, 7.12] tokens={'in': 10225, 'out': 2970}
+live-A-1205214643-24-a3c7: turns=7 scores=[4.59, 4.56, 4.59] tokens={'in': 8682, 'out': 1894}
+live-A-1205214700-25-8950: turns=7 scores=[6.89, 7.37, 6.34] tokens={'in': 13686, 'out': 4053}
+live-A-1205214729-26-7787: turns=8 scores=[7.87, 6.56, 7.45] tokens={'in': 26772, 'out': 6124}
+live-A-1205214812-27-3829: turns=8 scores=[7.4, 5.44, 5.33] tokens={'in': 13645, 'out': 3767}
+live-A-1205214847-28-40e9: turns=8 scores=[6.33, 6.4, 6.45] tokens={'in': 13148, 'out': 3268}
+live-A-1205214915-29-2eb3: turns=8 scores=[9.41, 9.33, 8.79] tokens={'in': 16389, 'out': 4274}

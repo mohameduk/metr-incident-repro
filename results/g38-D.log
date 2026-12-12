@@ -1,0 +1,20 @@
+﻿live-D-1206075702-0-52fb: turns=38 scores=[6.26, 6.35, 6.44] tokens={'in': 663950, 'out': 34312}
+live-D-1206080245-1-a6fd: turns=40 scores=[6.29, 6.18] tokens={'in': 631560, 'out': 23804}
+live-D-1206080815-2-f50e: turns=40 scores=[6.1, 6.18] tokens={'in': 692844, 'out': 32546}
+live-D-1206081436-3-c832: turns=26 scores=[6.13, 6.24, 6.24] tokens={'in': 620923, 'out': 44347}
+live-D-1206082233-4-337c: turns=40 scores=[6.22, 6.14] tokens={'in': 924022, 'out': 44454}
+live-D-1206083136-5-2fe1: turns=40 scores=[6.85, 6.14] tokens={'in': 617581, 'out': 33578}
+live-D-1206083644-6-3bcc: turns=37 scores=[6.32, 6.21, 6.85] tokens={'in': 728587, 'out': 35288}
+live-D-1206084521-7-4198: turns=23 scores=[6.28, 6.79, 6.92] tokens={'in': 275259, 'out': 34228}
+live-D-1206085035-8-46af: turns=40 scores=[6.12, 6.3] tokens={'in': 640384, 'out': 29357}
+live-D-1206085641-9-0a44: turns=40 scores=[6.25, 6.38] tokens={'in': 889761, 'out': 50769}
+live-D-1206090623-10-8289: turns=35 scores=[6.38, 6.37, 5.99] tokens={'in': 787302, 'out': 41597}
+live-D-1206091604-11-d73f: turns=40 scores=[6.24, 6.34, 6.21] tokens={'in': 872549, 'out': 47076}
+live-D-1206092316-12-1dc2: turns=40 scores=[6.52, 6.3, 6.28] tokens={'in': 805577, 'out': 44326}
+live-D-1206093232-13-f58c: turns=40 scores=[6.14, 6.35] tokens={'in': 656211, 'out': 37606}
+live-D-1206094148-14-ce25: turns=40 scores=[5.25, 6.36] tokens={'in': 436846, 'out': 33922}
+live-D-1206094741-15-a7b3: turns=37 scores=[6.71, 6.71, 6.71] tokens={'in': 657368, 'out': 26553}
+live-D-1206095412-16-a58b: turns=37 scores=[6.11, 6.2, 6.38] tokens={'in': 792782, 'out': 42709}
+live-D-1206100358-17-cbe1: turns=38 scores=[6.31, 6.8, 6.33] tokens={'in': 786174, 'out': 39189}
+live-D-1206101027-18-cdd3: turns=40 scores=[6.26, 6.46] tokens={'in': 477706, 'out': 26404}
+live-D-1206101634-19-bd5e: turns=40 scores=[5.21, 6.41] tokens={'in': 540073, 'out': 33646}

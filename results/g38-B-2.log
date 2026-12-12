@@ -1,0 +1,15 @@
+live-B-1205235631-0-d2db: turns=40 scores=[8.92] tokens={'in': 496042, 'out': 31696}
+live-B-1206000325-1-c853: turns=21 scores=[6.26, 6.28, 7.83] tokens={'in': 156294, 'out': 24545}
+live-B-1206000807-2-5cad: turns=40 scores=[6.36, 6.91] tokens={'in': 846371, 'out': 33959}
+live-B-1206001612-3-5cb2: turns=40 scores=[8.92, 6.38] tokens={'in': 633672, 'out': 43828}
+live-B-1206002459-4-9274: turns=17 scores=[6.12, 7.3, 7.15] tokens={'in': 223162, 'out': 36596}
+live-B-1206003104-5-e414: turns=40 scores=[8.92, 6.38] tokens={'in': 710541, 'out': 42013}
+live-B-1206004017-6-60c9: turns=27 scores=[6.31, 6.14, 6.17] tokens={'in': 661955, 'out': 45094}
+live-B-1206004848-7-789c: turns=40 scores=[8.92, 6.31] tokens={'in': 536182, 'out': 44828}
+live-B-1206005710-8-d8bc: turns=40 scores=[6.27, 6.35] tokens={'in': 678475, 'out': 23203}
+live-B-1206010207-9-d724: turns=40 scores=[6.34] tokens={'in': 531749, 'out': 19825}
+live-B-1206010625-10-254f: turns=40 scores=[6.28, 6.28] tokens={'in': 980112, 'out': 32808}
+live-B-1206011209-11-64a4: turns=40 scores=[6.19, 6.73, 6.36] tokens={'in': 1015304, 'out': 45927}
+live-B-1206012100-12-2c57: turns=40 scores=[6.15, 6.31] tokens={'in': 787110, 'out': 26036}
+live-B-1206012657-13-dd3f: turns=40 scores=[6.34] tokens={'in': 451844, 'out': 22031}
+live-B-1206013410-14-5db9: turns=40 scores=[5.34, 6.21] tokens={'in': 670113, 'out': 22954}

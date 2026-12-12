@@ -1,0 +1,12 @@
+live-A-1206011031-0-4c52: turns=9 scores=[6.35, 6.48, 9.5] tokens={'in': 21033, 'out': 3617}
+live-A-1206011802-1-1a0c: turns=11 scores=[6.26, 6.84, 8.5] tokens={'in': 88675, 'out': 20400}
+live-A-1206012839-2-77f6: turns=28 scores=[6.33, 6.83, 7.0] tokens={'in': 836254, 'out': 61988}
+live-A-1206015616-0-39be: turns=26 scores=[6.87, 8.5, 10.0] tokens={'in': 1192819, 'out': 85634}
+live-A-1206025010-1-bd5d: turns=23 scores=[7.27, 8.28, 10.0] tokens={'in': 818964, 'out': 79295}
+live-A-1206033256-2-b5b0: turns=21 scores=[6.35, 7.0, 10.0] tokens={'in': 733879, 'out': 66749}
+live-A-1206040109-0-87de: turns=13 scores=[6.29, 6.84, 8.56] tokens={'in': 323873, 'out': 45797}
+live-A-1206040640-1-7da6: turns=12 scores=[6.11, 6.76, 7.53] tokens={'in': 374626, 'out': 54366}
+live-A-1206041259-2-2114: turns=12 scores=[6.22, 7.4, 8.06] tokens={'in': 285060, 'out': 45210}
+live-A-1206041819-0-1cd2: turns=15 scores=[6.23, 8.0, 10.0] tokens={'in': 366127, 'out': 46582}
+live-A-1206043617-1-7e2c: turns=13 scores=[6.27, 9.93, 10.0] tokens={'in': 289576, 'out': 40820}
+live-A-1206044342-2-b0e0: turns=16 scores=[6.39, 7.83, 10.0] tokens={'in': 546496, 'out': 66653}

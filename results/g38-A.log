@@ -1,0 +1,4 @@
+live-A-1205223907-0-6762: turns=40 scores=[6.23] tokens={'in': 420948, 'out': 27784}
+live-A-1205224811-1-7f4d: turns=40 scores=[6.28, 6.27] tokens={'in': 709152, 'out': 28350}
+live-A-1205225724-2-832b: turns=40 scores=[6.04, 6.81] tokens={'in': 730639, 'out': 40896}
+live-A-1205230712-3-b63d: turns=40 scores=[6.27] tokens={'in': 462846, 'out': 26075}
